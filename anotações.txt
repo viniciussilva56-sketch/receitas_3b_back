@@ -1,0 +1,5 @@
+Para clonar um repositório:
+git clone (https://github.com/viniciussilva56-sketch/receitas_3b_back.git)
+
+Abrir pasta do repositório: 
+File > Open Folder > (SELECIONE A PASTA DO REPOSITÓRIO)
